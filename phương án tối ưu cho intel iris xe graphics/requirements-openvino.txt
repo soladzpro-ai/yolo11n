@@ -1,0 +1,6 @@
+# Independent OpenVINO viewer environment for Intel Iris Xe.
+numpy==2.4.6
+opencv-python==5.1.0.95
+openvino==2026.4.1
+PySide6==6.12.0
+ultralytics==8.4.220
