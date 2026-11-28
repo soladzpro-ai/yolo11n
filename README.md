@@ -1,5 +1,7 @@
 # YOLO11n trên Lenovo ThinkBook 14 G2 ITL
 
+Viewer chính hiện dùng **PySide6** với giao diện desktop dark, camera realtime chạy luồng nền và khung hình tràn viền. Luồng xử lý YOLO11n/OpenCV vẫn giữ nguyên; `yolo_viewer.py` Tkinter cũ được giữ lại làm fallback.
+
 ## Cài sạch Python 3.11 bằng CMD
 
 Trả lời câu hỏi copy/paste: **Y**. Các lệnh bên dưới có thể copy/paste theo đúng thứ tự.
